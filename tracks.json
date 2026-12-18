@@ -1,0 +1,162 @@
+[
+ {
+  "id": "music-box",
+  "n": 1,
+  "title": "Music Box Lullaby",
+  "inst": "music box, glockenspiel, cello pizzicato · 3/4 · 63 bpm",
+  "suits": "sleep, children, night villages",
+  "group": "Sleep & deep night"
+ },
+ {
+  "id": "deep-ocean",
+  "n": 2,
+  "title": "Deep Ocean",
+  "inst": "tuba, contrabass, low tremolo swells, sea hush · no beat",
+  "suits": "deep sleep, sea, underwater",
+  "group": null
+ },
+ {
+  "id": "tremolo-aurora",
+  "n": 3,
+  "title": "Tremolo Aurora",
+  "inst": "shimmering tremolo strings, glockenspiel sparks · no beat",
+  "suits": "snow, northern lights, stars",
+  "group": null
+ },
+ {
+  "id": "bowls-bells",
+  "n": 4,
+  "title": "Singing Bowls & Bells",
+  "inst": "singing bowls, Nepalese bells, a far gong, low drone",
+  "suits": "Himalaya, monasteries, meditation",
+  "group": null
+ },
+ {
+  "id": "gymnopedie",
+  "n": 5,
+  "title": "Slow Piano Waltz",
+  "inst": "solo soft upright piano · 3/4 · 58 bpm, gently rubato",
+  "suits": "study rooms, rain on windows, evenings",
+  "group": "Study & focus"
+ },
+ {
+  "id": "lofi",
+  "n": 6,
+  "title": "Lo-fi Study Room",
+  "inst": "jazz-chord piano, soft kick and brushes, vinyl · 74 bpm swing",
+  "suits": "study, desks, late nights",
+  "group": null
+ },
+ {
+  "id": "baroque",
+  "n": 7,
+  "title": "Baroque Ground",
+  "inst": "solo violin canon over a falling cello ground, harp · 66 bpm",
+  "suits": "libraries, old towns, reading",
+  "group": null
+ },
+ {
+  "id": "marimba",
+  "n": 8,
+  "title": "Marimba Ripples",
+  "inst": "two marimba patterns drifting in phase, bassoon, flute · 84 bpm",
+  "suits": "focus, water, rivers",
+  "group": null
+ },
+ {
+  "id": "pizzicato-rain",
+  "n": 9,
+  "title": "Pizzicato Rain",
+  "inst": "plucked violins and cellos, clarinet tune · 76 bpm",
+  "suits": "rain, rooftops, cosy rooms",
+  "group": null
+ },
+ {
+  "id": "night-cafe",
+  "n": 10,
+  "title": "Night Café",
+  "inst": "electric piano, clarinet, walking bass, brushes · 58 bpm ballad",
+  "suits": "city rain, cafés, trains",
+  "group": null
+ },
+ {
+  "id": "oboe-pastoral",
+  "n": 11,
+  "title": "Oboe Pastoral",
+  "inst": "oboe tune, rolling harp, bassoon · 6/8 lilt",
+  "suits": "meadows, mornings, farms",
+  "group": "Mornings & bright days"
+ },
+ {
+  "id": "kalimba",
+  "n": 12,
+  "title": "Kalimba Garden",
+  "inst": "thumb piano patterns, shaker, plucked bass · 92 bpm",
+  "suits": "gardens, sunny days, light study",
+  "group": null
+ },
+ {
+  "id": "xylo-spring",
+  "n": 13,
+  "title": "Spring Morning",
+  "inst": "xylophone and glockenspiel tune, plucked strings · 88 bpm",
+  "suits": "spring, birds, bright mornings",
+  "group": null
+ },
+ {
+  "id": "raga-dawn",
+  "n": 14,
+  "title": "Morning Raga (Bhupali)",
+  "inst": "tanpura, oboe as shehnai-like alaap, santoor-like harp",
+  "suits": "ghats, Indian mornings, ashrams",
+  "group": null
+ },
+ {
+  "id": "string-chorale",
+  "n": 15,
+  "title": "String Chorale",
+  "inst": "four-part strings like a hymn, with breaths · 48 bpm",
+  "suits": "temples, dawn, solemn places",
+  "group": "Still & sacred"
+ },
+ {
+  "id": "organ-cloister",
+  "n": 16,
+  "title": "Organ Cloister",
+  "inst": "quiet organ with suspensions, solo violin · 46 bpm",
+  "suits": "cathedrals, cloisters, candlelight",
+  "group": null
+ },
+ {
+  "id": "brass-dusk",
+  "n": 17,
+  "title": "Brass at Dusk",
+  "inst": "soft horns, trombone, tuba, muted horn tune · 52 bpm",
+  "suits": "mountains, forts, sunsets",
+  "group": null
+ },
+ {
+  "id": "cello-fire",
+  "n": 18,
+  "title": "Cello by the Fire",
+  "inst": "close solo cello, soft piano chords, dry small room · 56 bpm",
+  "suits": "hearths, cabins, winter evenings",
+  "group": "Warm & wintry"
+ },
+ {
+  "id": "celesta-snow",
+  "n": 19,
+  "title": "Celesta Snowfall",
+  "inst": "falling celesta chords, non-vibrato flute, string glow · 3/4",
+  "suits": "snowfall, winter, Christmas lights",
+  "group": null
+ },
+ {
+  "id": "analog-drift",
+  "n": 20,
+  "title": "Analogue Drift",
+  "inst": "warm synth pads, echoing plucks, sub bass · 70 bpm",
+  "suits": "space, planets, night cities",
+  "group": null
+ }
+]
